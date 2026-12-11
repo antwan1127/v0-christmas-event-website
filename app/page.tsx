@@ -1272,7 +1272,7 @@ export default function HollyJollyPage() {
                     <p className="mb-3 font-arabic text-gray-700">واتساب: 24/7</p>
                     <div className="flex flex-wrap justify-center gap-4">
                       <a href="https://wa.me/201043436043" target="_blank" rel="noopener noreferrer" className="font-bold text-red-600 underline">01043436043</a>
-                      <a href="https://wa.me/201096444756" target="_blank" rel="noopener noreferrer" className="font-bold text-red-600 underline">01096444756</a>
+                      <a href="https://wa.me/201096447756" target="_blank" rel="noopener noreferrer" className="font-bold text-red-600 underline">01096447756</a>
                     </div>
                   </div>
 
