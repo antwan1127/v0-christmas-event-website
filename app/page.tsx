@@ -744,7 +744,7 @@ export default function HollyJollyPage() {
       <li className="flex items-start space-x-2">
         <span className="text-red-500 font-bold">•</span>
         <span className="font-arabic">
-          آخر ميعاد للحجز instapay واسترداد التذاكر هو ٢٣ ديسمبر
+          آخر موعد للحجز عبر InstaPay ولطلب استرداد التذاكر هو ٢٣ ديسمبر
         </span>
       </li>
 
