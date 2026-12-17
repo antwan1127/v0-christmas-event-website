@@ -734,11 +734,17 @@ export default function HollyJollyPage() {
 
     <ul className="space-y-2 text-sm text-gray-700">
 
-      {/* Refund Deadline */}
+      {/* Refund Deadlines */}
       <li className="flex items-start space-x-2">
         <span className="text-red-500 font-bold">•</span>
         <span className="font-arabic">
-          آخر ميعاد للحجز واسترداد التذاكر هو ١٨ ديسمبر
+          آخر ميعاد للحجز كاش واسترداد التذاكر هو ٢٠ ديسمبر
+        </span>
+      </li>
+      <li className="flex items-start space-x-2">
+        <span className="text-red-500 font-bold">•</span>
+        <span className="font-arabic">
+          آخر ميعاد للحجز instapay واسترداد التذاكر هو ٢٣ ديسمبر
         </span>
       </li>
 
