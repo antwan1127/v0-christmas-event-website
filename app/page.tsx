@@ -445,18 +445,6 @@ export default function HollyJollyPage() {
   </div>
 </div>
 
-                  <div className="rounded-lg border-2 border-red-200 bg-red-50 p-5 text-center">
-                    <h3 className="mb-3 text-xl font-bold text-red-600 font-arabic">التواصل معنا</h3>
-                    <p className="font-arabic text-gray-700">المكالمات الهاتفية:</p>
-                    <p className="font-arabic text-gray-700">الجمعة والسبت: طوال اليوم</p>
-                    <p className="font-arabic text-gray-700">من الأحد إلى الخميس: من ٢ مساءً حتى ١١ مساءً</p>
-                    <p className="mb-3 font-arabic text-gray-700">واتساب: 24/7</p>
-                    <div className="flex flex-wrap justify-center gap-4">
-                      <a href="tel:+201043436043" className="font-bold text-red-600 underline">01043436043</a>
-                      <a href="tel:+201096447756" className="font-bold text-red-600 underline">01096447756</a>
-                    </div>
-                  </div>
-
                 </div>
               </CardContent>
             </Card>
