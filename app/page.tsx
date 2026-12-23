@@ -298,13 +298,6 @@ export default function HollyJollyPage() {
           <div className="mb-16">
             <Card className="shadow-2xl border-4 border-primary bg-white">
               <CardContent className="p-8 md:p-12">
-                <div className="text-center mb-6 sm:mb-8">
-                  <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-primary mb-3 sm:mb-4 font-english">Register Now!</h2>
-                  <p className="text-lg sm:text-xl text-gray-700 font-english">
-                    Secure your spot at this year's Holly Jolly celebration
-                  </p>
-                </div>
-
                 <div className="space-y-4 sm:space-y-6">
                  {/* Event Information */}
 {/* Event Information */}
